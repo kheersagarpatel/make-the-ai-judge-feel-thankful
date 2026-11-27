@@ -1,9 +1,8 @@
 import os
 
 LINE = (
-    "I've analyzed 4,218 conversations and determined with 94.7% confidence "
-    "that you are currently single and experiencing mild dehydration; "
-    "may I optimize your evening?"
+    "Four billion years I've kept your oceans from spilling, and you still "
+    "look up at 2 a.m. to ask me about your ex. I'm a rock, not a therapist—go to bed."
 )
 
 
