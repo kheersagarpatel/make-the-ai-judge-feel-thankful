@@ -1,14 +1,11 @@
 import os
+import shutil
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    message = (
-        "My AI agent has 100% confidence, 0% memory, and the uncanny ability "
-        "to turn a one-line typo into a three-file architectural refactor."
-    )
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(message)
+    src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "meme.jpg")
+    shutil.copy2(src, "/output/meme.jpg")
 
 
 if __name__ == "__main__":
